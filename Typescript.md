@@ -11,3 +11,11 @@ Run:
 ```bash
 npx tsc -p tsconfig.ng-doc.json --showConfig
 ```
+
+## Check TypeScript run project error
+
+If the error is not clear or the tsconfig file has error like paths would not be resolvable at runtime try this command
+
+```bash
+npx tsc -p tsconfig.json --noEmit
+```
